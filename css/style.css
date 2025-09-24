@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  color: #f3f3f3;
+  background-color: #3e5879;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+  align-items: center;
+  /*Margin: TOP Direita baixo Esquerda */
+  margin: 20px 5px 10px 5px;
+  border-radius: 10px;
+  background-color: #213555;
+  margin-bottom: 30px;
+}
+
+.cabecalho .logo {
+  padding: 100 100 100 100;
+  width: 25vw;
+  height: 10vh;
+
+}
+
+.cabecalho h1 {
+  /**Margin: TOP Direita baixo Esquerda */  
+  margin: 20px;
+  padding-left: 20px;
+  font-size: 50px;
+}
+
+.tabela{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 99vw;
+  margin: 10px;
+  word-break: break-all;
+  word-wrap: break-word;
+}
+
+thead{
+  width: 99vw;
+}
+
+tbody{
+  width: 110vw;
+}
+
+tr, tr, td, tr{
+  width: 100vw;
+  background-color: tomato;
+  text-align: center;
+  align-items: center;
+}
+
+.marca {
+  background-color:#9e1b19;
+  border-radius: 15px;
+  font-size: 25px;
+}
